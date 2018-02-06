@@ -7,12 +7,16 @@ First, we explain which functions this class have.
 include('Aes.php');
 ```
 Then
+
 ```
 <?php
 //avalible: AES128 AES192 AES256 or aes128 aes192 aes256.
 //new saikonophpAes($encryption_key,$iv,'aes128');
 $encryption = new saikonophpAes(null,null,'aes128');
 ```
+**You dont need to use AES128 you can also AES192 or AES256**
+
+
 If you specify encryption key and iv as null, they will be created, depends on encryption type.
 
 
