@@ -49,7 +49,7 @@ $crypt->decrypt($encrypted)
 
 ```
 
-You can just select it like this:
+You can just select encryption key and iv key like this:
 ```
 <?php
 $crypt->setEncryptionKey('encryption key');
