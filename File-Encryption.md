@@ -1,3 +1,6 @@
+**You dont need to use AES128 you can also AES192 or AES256**
+
+
 Do you want to encrypt a file, with aes?
 
 Here is a tutorial how to do, with this php class.
