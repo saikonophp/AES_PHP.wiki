@@ -38,6 +38,8 @@ $savetoFile is a folder / or file, where will be decrypted file stored.
 <?php
 $crypt->decrypt_file('testfile_encrypted.png', 'myoriginalfile.png');
 ```
+//myoriginalfile.png is our decrypted file.
+
 
 
 
